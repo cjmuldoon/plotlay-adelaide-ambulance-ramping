@@ -5,15 +5,13 @@ hospital beyond 30 minutes: its ramping measure. At Lyell McEwin Hospital in Eli
 1,440 in 2019 to 8,313 in 2025 (5.8 times), and 10,511 in January to October 2026. August 2026 had 1,613 hours, the
 most in any month since the series began in July 2017.
 
-![The funnel: a timeline of monthly bars under the map, each thread dropping into a histogram of months by hours, then along the last kilometre of road into a glass at the ambulance bay whose level is the 12-month average](visuals/hero_16x9.jpg)
+![The funnel: a timeline of monthly bars under the map, each thread dropping into the column for its year in a card over the map, then along the last kilometre of road to the ambulance bay](visuals/hero_16x9.jpg)
 
 Made in [Plotlay](https://www.getplotlay.com)'s Analysis as a funnel chart: a bar for each month from January 2019 to
-October 2026, as tall as its hours ramped. Each month's thread, coloured by its hours, drops into a histogram of
-months by hours ramped, then runs along the last kilometre of road and pours into a glass at the hospital's ambulance
-bay. Each month stays in the glass for 12 months, so the glass holds the last 12 months and its level is their
-average: 974 hours a month in the year to October 2026, against 120 in 2019 (the dashed mark). A line across the
-glass traces the average over the years. Each thread is a month of hours, not an ambulance. The roads are to scale;
-the histogram and the glass are schematic.
+October 2026, as tall as its hours ramped. Each month's thread, coloured by its hours, drops into the column for its
+year as a block as tall as its hours, then runs on along the last kilometre of road to the hospital's ambulance bay.
+The columns climb from 1,440 hours in 2019 to 8,313 in 2025, and 10,511 in 2026 to October. Each thread is a month
+of hours, not an ambulance. The roads are to scale.
 
 **Each line is a month of published hours, not an ambulance.** No individual ambulance records are used or implied.
 
