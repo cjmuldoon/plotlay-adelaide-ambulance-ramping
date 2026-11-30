@@ -1,0 +1,1345 @@
+Level,Hospital or network,Code,Month,Hours ramped
+hospital,Flinders Medical Centre,FMC,2017-07,149
+hospital,Royal Adelaide Hospital,RAH,2017-07,76
+hospital,Lyell McEwin Hospital,LMH,2017-07,26
+hospital,Modbury Hospital,MPH,2017-07,15
+hospital,Noarlunga Hospital,NHS,2017-07,4
+hospital,The Queen Elizabeth Hospital,QEH,2017-07,55
+hospital,Women's and Children's Hospital,WCH,2017-07,4
+hospital,Flinders Medical Centre,FMC,2017-08,220
+hospital,Royal Adelaide Hospital,RAH,2017-08,119
+hospital,Lyell McEwin Hospital,LMH,2017-08,36
+hospital,Modbury Hospital,MPH,2017-08,23
+hospital,Noarlunga Hospital,NHS,2017-08,9
+hospital,The Queen Elizabeth Hospital,QEH,2017-08,73
+hospital,Women's and Children's Hospital,WCH,2017-08,4
+hospital,Flinders Medical Centre,FMC,2017-09,273
+hospital,Royal Adelaide Hospital,RAH,2017-09,357
+hospital,Lyell McEwin Hospital,LMH,2017-09,45
+hospital,Modbury Hospital,MPH,2017-09,61
+hospital,Noarlunga Hospital,NHS,2017-09,5
+hospital,The Queen Elizabeth Hospital,QEH,2017-09,133
+hospital,Women's and Children's Hospital,WCH,2017-09,5
+hospital,Flinders Medical Centre,FMC,2017-10,235
+hospital,Royal Adelaide Hospital,RAH,2017-10,229
+hospital,Lyell McEwin Hospital,LMH,2017-10,39
+hospital,Modbury Hospital,MPH,2017-10,37
+hospital,Noarlunga Hospital,NHS,2017-10,8
+hospital,The Queen Elizabeth Hospital,QEH,2017-10,107
+hospital,Women's and Children's Hospital,WCH,2017-10,5
+hospital,Flinders Medical Centre,FMC,2017-11,215
+hospital,Royal Adelaide Hospital,RAH,2017-11,196
+hospital,Lyell McEwin Hospital,LMH,2017-11,35
+hospital,Modbury Hospital,MPH,2017-11,21
+hospital,Noarlunga Hospital,NHS,2017-11,10
+hospital,The Queen Elizabeth Hospital,QEH,2017-11,75
+hospital,Women's and Children's Hospital,WCH,2017-11,3
+hospital,Flinders Medical Centre,FMC,2017-12,182
+hospital,Royal Adelaide Hospital,RAH,2017-12,191
+hospital,Lyell McEwin Hospital,LMH,2017-12,38
+hospital,Modbury Hospital,MPH,2017-12,18
+hospital,Noarlunga Hospital,NHS,2017-12,5
+hospital,The Queen Elizabeth Hospital,QEH,2017-12,43
+hospital,Women's and Children's Hospital,WCH,2017-12,4
+hospital,Flinders Medical Centre,FMC,2018-01,157
+hospital,Royal Adelaide Hospital,RAH,2018-01,211
+hospital,Lyell McEwin Hospital,LMH,2018-01,25
+hospital,Modbury Hospital,MPH,2018-01,22
+hospital,Noarlunga Hospital,NHS,2018-01,5
+hospital,The Queen Elizabeth Hospital,QEH,2018-01,91
+hospital,Women's and Children's Hospital,WCH,2018-01,6
+hospital,Flinders Medical Centre,FMC,2018-02,222
+hospital,Royal Adelaide Hospital,RAH,2018-02,274
+hospital,Lyell McEwin Hospital,LMH,2018-02,40
+hospital,Modbury Hospital,MPH,2018-02,55
+hospital,Noarlunga Hospital,NHS,2018-02,6
+hospital,The Queen Elizabeth Hospital,QEH,2018-02,51
+hospital,Women's and Children's Hospital,WCH,2018-02,4
+hospital,Flinders Medical Centre,FMC,2018-03,246
+hospital,Royal Adelaide Hospital,RAH,2018-03,305
+hospital,Lyell McEwin Hospital,LMH,2018-03,49
+hospital,Modbury Hospital,MPH,2018-03,36
+hospital,Noarlunga Hospital,NHS,2018-03,12
+hospital,The Queen Elizabeth Hospital,QEH,2018-03,93
+hospital,Women's and Children's Hospital,WCH,2018-03,7
+hospital,Flinders Medical Centre,FMC,2018-04,280
+hospital,Royal Adelaide Hospital,RAH,2018-04,300
+hospital,Lyell McEwin Hospital,LMH,2018-04,66
+hospital,Modbury Hospital,MPH,2018-04,39
+hospital,Noarlunga Hospital,NHS,2018-04,9
+hospital,The Queen Elizabeth Hospital,QEH,2018-04,129
+hospital,Women's and Children's Hospital,WCH,2018-04,5
+hospital,Flinders Medical Centre,FMC,2018-05,289
+hospital,Royal Adelaide Hospital,RAH,2018-05,396
+hospital,Lyell McEwin Hospital,LMH,2018-05,58
+hospital,Modbury Hospital,MPH,2018-05,22
+hospital,Noarlunga Hospital,NHS,2018-05,10
+hospital,The Queen Elizabeth Hospital,QEH,2018-05,151
+hospital,Women's and Children's Hospital,WCH,2018-05,8
+hospital,Flinders Medical Centre,FMC,2018-06,327
+hospital,Royal Adelaide Hospital,RAH,2018-06,500
+hospital,Lyell McEwin Hospital,LMH,2018-06,58
+hospital,Modbury Hospital,MPH,2018-06,23
+hospital,Noarlunga Hospital,NHS,2018-06,10
+hospital,The Queen Elizabeth Hospital,QEH,2018-06,105
+hospital,Women's and Children's Hospital,WCH,2018-06,7
+hospital,Flinders Medical Centre,FMC,2018-07,286
+hospital,Royal Adelaide Hospital,RAH,2018-07,511
+hospital,Lyell McEwin Hospital,LMH,2018-07,90
+hospital,Modbury Hospital,MPH,2018-07,48
+hospital,Noarlunga Hospital,NHS,2018-07,9
+hospital,The Queen Elizabeth Hospital,QEH,2018-07,166
+hospital,Women's and Children's Hospital,WCH,2018-07,6
+hospital,Flinders Medical Centre,FMC,2018-08,363
+hospital,Royal Adelaide Hospital,RAH,2018-08,603
+hospital,Lyell McEwin Hospital,LMH,2018-08,86
+hospital,Modbury Hospital,MPH,2018-08,52
+hospital,Noarlunga Hospital,NHS,2018-08,20
+hospital,The Queen Elizabeth Hospital,QEH,2018-08,154
+hospital,Women's and Children's Hospital,WCH,2018-08,6
+hospital,Flinders Medical Centre,FMC,2018-09,461
+hospital,Royal Adelaide Hospital,RAH,2018-09,561
+hospital,Lyell McEwin Hospital,LMH,2018-09,81
+hospital,Modbury Hospital,MPH,2018-09,41
+hospital,Noarlunga Hospital,NHS,2018-09,9
+hospital,The Queen Elizabeth Hospital,QEH,2018-09,147
+hospital,Women's and Children's Hospital,WCH,2018-09,5
+hospital,Flinders Medical Centre,FMC,2018-10,384
+hospital,Royal Adelaide Hospital,RAH,2018-10,388
+hospital,Lyell McEwin Hospital,LMH,2018-10,93
+hospital,Modbury Hospital,MPH,2018-10,36
+hospital,Noarlunga Hospital,NHS,2018-10,11
+hospital,The Queen Elizabeth Hospital,QEH,2018-10,115
+hospital,Women's and Children's Hospital,WCH,2018-10,4
+hospital,Flinders Medical Centre,FMC,2018-11,331
+hospital,Royal Adelaide Hospital,RAH,2018-11,691
+hospital,Lyell McEwin Hospital,LMH,2018-11,107
+hospital,Modbury Hospital,MPH,2018-11,48
+hospital,Noarlunga Hospital,NHS,2018-11,12
+hospital,The Queen Elizabeth Hospital,QEH,2018-11,159
+hospital,Women's and Children's Hospital,WCH,2018-11,4
+hospital,Flinders Medical Centre,FMC,2018-12,361
+hospital,Royal Adelaide Hospital,RAH,2018-12,500
+hospital,Lyell McEwin Hospital,LMH,2018-12,81
+hospital,Modbury Hospital,MPH,2018-12,41
+hospital,Noarlunga Hospital,NHS,2018-12,19
+hospital,The Queen Elizabeth Hospital,QEH,2018-12,150
+hospital,Women's and Children's Hospital,WCH,2018-12,8
+hospital,Flinders Medical Centre,FMC,2019-01,395
+hospital,Royal Adelaide Hospital,RAH,2019-01,583
+hospital,Lyell McEwin Hospital,LMH,2019-01,91
+hospital,Modbury Hospital,MPH,2019-01,54
+hospital,Noarlunga Hospital,NHS,2019-01,14
+hospital,The Queen Elizabeth Hospital,QEH,2019-01,191
+hospital,Women's and Children's Hospital,WCH,2019-01,5
+hospital,Flinders Medical Centre,FMC,2019-02,462
+hospital,Royal Adelaide Hospital,RAH,2019-02,640
+hospital,Lyell McEwin Hospital,LMH,2019-02,89
+hospital,Modbury Hospital,MPH,2019-02,39
+hospital,Noarlunga Hospital,NHS,2019-02,15
+hospital,The Queen Elizabeth Hospital,QEH,2019-02,142
+hospital,Women's and Children's Hospital,WCH,2019-02,6
+hospital,Flinders Medical Centre,FMC,2019-03,406
+hospital,Royal Adelaide Hospital,RAH,2019-03,449
+hospital,Lyell McEwin Hospital,LMH,2019-03,102
+hospital,Modbury Hospital,MPH,2019-03,50
+hospital,Noarlunga Hospital,NHS,2019-03,18
+hospital,The Queen Elizabeth Hospital,QEH,2019-03,112
+hospital,Women's and Children's Hospital,WCH,2019-03,12
+hospital,Flinders Medical Centre,FMC,2019-04,451
+hospital,Royal Adelaide Hospital,RAH,2019-04,569
+hospital,Lyell McEwin Hospital,LMH,2019-04,129
+hospital,Modbury Hospital,MPH,2019-04,73
+hospital,Noarlunga Hospital,NHS,2019-04,26
+hospital,The Queen Elizabeth Hospital,QEH,2019-04,171
+hospital,Women's and Children's Hospital,WCH,2019-04,8
+hospital,Flinders Medical Centre,FMC,2019-05,503
+hospital,Royal Adelaide Hospital,RAH,2019-05,698
+hospital,Lyell McEwin Hospital,LMH,2019-05,132
+hospital,Modbury Hospital,MPH,2019-05,76
+hospital,Noarlunga Hospital,NHS,2019-05,23
+hospital,The Queen Elizabeth Hospital,QEH,2019-05,143
+hospital,Women's and Children's Hospital,WCH,2019-05,11
+hospital,Flinders Medical Centre,FMC,2019-06,476
+hospital,Royal Adelaide Hospital,RAH,2019-06,669
+hospital,Lyell McEwin Hospital,LMH,2019-06,128
+hospital,Modbury Hospital,MPH,2019-06,64
+hospital,Noarlunga Hospital,NHS,2019-06,31
+hospital,The Queen Elizabeth Hospital,QEH,2019-06,176
+hospital,Women's and Children's Hospital,WCH,2019-06,10
+hospital,Flinders Medical Centre,FMC,2019-07,483
+hospital,Royal Adelaide Hospital,RAH,2019-07,655
+hospital,Lyell McEwin Hospital,LMH,2019-07,132
+hospital,Modbury Hospital,MPH,2019-07,82
+hospital,Noarlunga Hospital,NHS,2019-07,17
+hospital,The Queen Elizabeth Hospital,QEH,2019-07,114
+hospital,Women's and Children's Hospital,WCH,2019-07,6
+hospital,Flinders Medical Centre,FMC,2019-08,544
+hospital,Royal Adelaide Hospital,RAH,2019-08,690
+hospital,Lyell McEwin Hospital,LMH,2019-08,118
+hospital,Modbury Hospital,MPH,2019-08,77
+hospital,Noarlunga Hospital,NHS,2019-08,24
+hospital,The Queen Elizabeth Hospital,QEH,2019-08,187
+hospital,Women's and Children's Hospital,WCH,2019-08,7
+hospital,Flinders Medical Centre,FMC,2019-09,638
+hospital,Royal Adelaide Hospital,RAH,2019-09,733
+hospital,Lyell McEwin Hospital,LMH,2019-09,147
+hospital,Modbury Hospital,MPH,2019-09,117
+hospital,Noarlunga Hospital,NHS,2019-09,28
+hospital,The Queen Elizabeth Hospital,QEH,2019-09,193
+hospital,Women's and Children's Hospital,WCH,2019-09,9
+hospital,Flinders Medical Centre,FMC,2019-10,593
+hospital,Royal Adelaide Hospital,RAH,2019-10,587
+hospital,Lyell McEwin Hospital,LMH,2019-10,112
+hospital,Modbury Hospital,MPH,2019-10,101
+hospital,Noarlunga Hospital,NHS,2019-10,35
+hospital,The Queen Elizabeth Hospital,QEH,2019-10,104
+hospital,Women's and Children's Hospital,WCH,2019-10,10
+hospital,Flinders Medical Centre,FMC,2019-11,535
+hospital,Royal Adelaide Hospital,RAH,2019-11,649
+hospital,Lyell McEwin Hospital,LMH,2019-11,142
+hospital,Modbury Hospital,MPH,2019-11,79
+hospital,Noarlunga Hospital,NHS,2019-11,25
+hospital,The Queen Elizabeth Hospital,QEH,2019-11,139
+hospital,Women's and Children's Hospital,WCH,2019-11,7
+hospital,Flinders Medical Centre,FMC,2019-12,469
+hospital,Royal Adelaide Hospital,RAH,2019-12,652
+hospital,Lyell McEwin Hospital,LMH,2019-12,118
+hospital,Modbury Hospital,MPH,2019-12,84
+hospital,Noarlunga Hospital,NHS,2019-12,34
+hospital,The Queen Elizabeth Hospital,QEH,2019-12,146
+hospital,Women's and Children's Hospital,WCH,2019-12,8
+hospital,Flinders Medical Centre,FMC,2020-01,443
+hospital,Royal Adelaide Hospital,RAH,2020-01,424
+hospital,Lyell McEwin Hospital,LMH,2020-01,125
+hospital,Modbury Hospital,MPH,2020-01,86
+hospital,Noarlunga Hospital,NHS,2020-01,19
+hospital,The Queen Elizabeth Hospital,QEH,2020-01,108
+hospital,Women's and Children's Hospital,WCH,2020-01,7
+hospital,Flinders Medical Centre,FMC,2020-02,430
+hospital,Royal Adelaide Hospital,RAH,2020-02,518
+hospital,Lyell McEwin Hospital,LMH,2020-02,122
+hospital,Modbury Hospital,MPH,2020-02,76
+hospital,Noarlunga Hospital,NHS,2020-02,15
+hospital,The Queen Elizabeth Hospital,QEH,2020-02,97
+hospital,Women's and Children's Hospital,WCH,2020-02,10
+hospital,Flinders Medical Centre,FMC,2020-03,280
+hospital,Royal Adelaide Hospital,RAH,2020-03,436
+hospital,Lyell McEwin Hospital,LMH,2020-03,128
+hospital,Modbury Hospital,MPH,2020-03,70
+hospital,Noarlunga Hospital,NHS,2020-03,15
+hospital,The Queen Elizabeth Hospital,QEH,2020-03,91
+hospital,Women's and Children's Hospital,WCH,2020-03,10
+hospital,Flinders Medical Centre,FMC,2020-04,122
+hospital,Royal Adelaide Hospital,RAH,2020-04,159
+hospital,Lyell McEwin Hospital,LMH,2020-04,117
+hospital,Modbury Hospital,MPH,2020-04,27
+hospital,Noarlunga Hospital,NHS,2020-04,12
+hospital,The Queen Elizabeth Hospital,QEH,2020-04,47
+hospital,Women's and Children's Hospital,WCH,2020-04,8
+hospital,Flinders Medical Centre,FMC,2020-05,306
+hospital,Royal Adelaide Hospital,RAH,2020-05,197
+hospital,Lyell McEwin Hospital,LMH,2020-05,105
+hospital,Modbury Hospital,MPH,2020-05,29
+hospital,Noarlunga Hospital,NHS,2020-05,15
+hospital,The Queen Elizabeth Hospital,QEH,2020-05,51
+hospital,Women's and Children's Hospital,WCH,2020-05,6
+hospital,Flinders Medical Centre,FMC,2020-06,366
+hospital,Royal Adelaide Hospital,RAH,2020-06,256
+hospital,Lyell McEwin Hospital,LMH,2020-06,132
+hospital,Modbury Hospital,MPH,2020-06,48
+hospital,Noarlunga Hospital,NHS,2020-06,24
+hospital,The Queen Elizabeth Hospital,QEH,2020-06,60
+hospital,Women's and Children's Hospital,WCH,2020-06,8
+hospital,Flinders Medical Centre,FMC,2020-07,425
+hospital,Royal Adelaide Hospital,RAH,2020-07,486
+hospital,Lyell McEwin Hospital,LMH,2020-07,165
+hospital,Modbury Hospital,MPH,2020-07,57
+hospital,Noarlunga Hospital,NHS,2020-07,16
+hospital,The Queen Elizabeth Hospital,QEH,2020-07,74
+hospital,Women's and Children's Hospital,WCH,2020-07,10
+hospital,Flinders Medical Centre,FMC,2020-08,730
+hospital,Royal Adelaide Hospital,RAH,2020-08,644
+hospital,Lyell McEwin Hospital,LMH,2020-08,181
+hospital,Modbury Hospital,MPH,2020-08,67
+hospital,Noarlunga Hospital,NHS,2020-08,19
+hospital,The Queen Elizabeth Hospital,QEH,2020-08,95
+hospital,Women's and Children's Hospital,WCH,2020-08,17
+hospital,Flinders Medical Centre,FMC,2020-09,507
+hospital,Royal Adelaide Hospital,RAH,2020-09,484
+hospital,Lyell McEwin Hospital,LMH,2020-09,150
+hospital,Modbury Hospital,MPH,2020-09,65
+hospital,Noarlunga Hospital,NHS,2020-09,21
+hospital,The Queen Elizabeth Hospital,QEH,2020-09,74
+hospital,Women's and Children's Hospital,WCH,2020-09,19
+hospital,Flinders Medical Centre,FMC,2020-10,686
+hospital,Royal Adelaide Hospital,RAH,2020-10,542
+hospital,Lyell McEwin Hospital,LMH,2020-10,190
+hospital,Modbury Hospital,MPH,2020-10,73
+hospital,Noarlunga Hospital,NHS,2020-10,25
+hospital,The Queen Elizabeth Hospital,QEH,2020-10,146
+hospital,Women's and Children's Hospital,WCH,2020-10,19
+hospital,Flinders Medical Centre,FMC,2020-11,505
+hospital,Royal Adelaide Hospital,RAH,2020-11,625
+hospital,Lyell McEwin Hospital,LMH,2020-11,215
+hospital,Modbury Hospital,MPH,2020-11,100
+hospital,Noarlunga Hospital,NHS,2020-11,35
+hospital,The Queen Elizabeth Hospital,QEH,2020-11,112
+hospital,Women's and Children's Hospital,WCH,2020-11,15
+hospital,Flinders Medical Centre,FMC,2020-12,465
+hospital,Royal Adelaide Hospital,RAH,2020-12,492
+hospital,Lyell McEwin Hospital,LMH,2020-12,183
+hospital,Modbury Hospital,MPH,2020-12,88
+hospital,Noarlunga Hospital,NHS,2020-12,13
+hospital,The Queen Elizabeth Hospital,QEH,2020-12,105
+hospital,Women's and Children's Hospital,WCH,2020-12,14
+hospital,Flinders Medical Centre,FMC,2021-01,672
+hospital,Royal Adelaide Hospital,RAH,2021-01,561
+hospital,Lyell McEwin Hospital,LMH,2021-01,189
+hospital,Modbury Hospital,MPH,2021-01,81
+hospital,Noarlunga Hospital,NHS,2021-01,37
+hospital,The Queen Elizabeth Hospital,QEH,2021-01,164
+hospital,Women's and Children's Hospital,WCH,2021-01,13
+hospital,Flinders Medical Centre,FMC,2021-02,599
+hospital,Royal Adelaide Hospital,RAH,2021-02,847
+hospital,Lyell McEwin Hospital,LMH,2021-02,210
+hospital,Modbury Hospital,MPH,2021-02,99
+hospital,Noarlunga Hospital,NHS,2021-02,13
+hospital,The Queen Elizabeth Hospital,QEH,2021-02,207
+hospital,Women's and Children's Hospital,WCH,2021-02,17
+hospital,Flinders Medical Centre,FMC,2021-03,803
+hospital,Royal Adelaide Hospital,RAH,2021-03,778
+hospital,Lyell McEwin Hospital,LMH,2021-03,165
+hospital,Modbury Hospital,MPH,2021-03,82
+hospital,Noarlunga Hospital,NHS,2021-03,29
+hospital,The Queen Elizabeth Hospital,QEH,2021-03,218
+hospital,Women's and Children's Hospital,WCH,2021-03,23
+hospital,Flinders Medical Centre,FMC,2021-04,888
+hospital,Royal Adelaide Hospital,RAH,2021-04,854
+hospital,Lyell McEwin Hospital,LMH,2021-04,150
+hospital,Modbury Hospital,MPH,2021-04,124
+hospital,Noarlunga Hospital,NHS,2021-04,30
+hospital,The Queen Elizabeth Hospital,QEH,2021-04,221
+hospital,Women's and Children's Hospital,WCH,2021-04,14
+hospital,Flinders Medical Centre,FMC,2021-05,1037
+hospital,Royal Adelaide Hospital,RAH,2021-05,946
+hospital,Lyell McEwin Hospital,LMH,2021-05,197
+hospital,Modbury Hospital,MPH,2021-05,152
+hospital,Noarlunga Hospital,NHS,2021-05,33
+hospital,The Queen Elizabeth Hospital,QEH,2021-05,404
+hospital,Women's and Children's Hospital,WCH,2021-05,29
+hospital,Flinders Medical Centre,FMC,2021-06,930
+hospital,Royal Adelaide Hospital,RAH,2021-06,807
+hospital,Lyell McEwin Hospital,LMH,2021-06,248
+hospital,Modbury Hospital,MPH,2021-06,161
+hospital,Noarlunga Hospital,NHS,2021-06,49
+hospital,The Queen Elizabeth Hospital,QEH,2021-06,197
+hospital,Women's and Children's Hospital,WCH,2021-06,24
+hospital,Flinders Medical Centre,FMC,2021-07,945
+hospital,Royal Adelaide Hospital,RAH,2021-07,893
+hospital,Lyell McEwin Hospital,LMH,2021-07,245
+hospital,Modbury Hospital,MPH,2021-07,134
+hospital,Noarlunga Hospital,NHS,2021-07,44
+hospital,The Queen Elizabeth Hospital,QEH,2021-07,248
+hospital,Women's and Children's Hospital,WCH,2021-07,28
+hospital,Flinders Medical Centre,FMC,2021-08,999
+hospital,Royal Adelaide Hospital,RAH,2021-08,989
+hospital,Lyell McEwin Hospital,LMH,2021-08,265
+hospital,Modbury Hospital,MPH,2021-08,131
+hospital,Noarlunga Hospital,NHS,2021-08,33
+hospital,The Queen Elizabeth Hospital,QEH,2021-08,286
+hospital,Women's and Children's Hospital,WCH,2021-08,23
+hospital,Flinders Medical Centre,FMC,2021-09,871
+hospital,Royal Adelaide Hospital,RAH,2021-09,908
+hospital,Lyell McEwin Hospital,LMH,2021-09,214
+hospital,Modbury Hospital,MPH,2021-09,155
+hospital,Noarlunga Hospital,NHS,2021-09,29
+hospital,The Queen Elizabeth Hospital,QEH,2021-09,270
+hospital,Women's and Children's Hospital,WCH,2021-09,24
+hospital,Flinders Medical Centre,FMC,2021-10,1040
+hospital,Royal Adelaide Hospital,RAH,2021-10,1067
+hospital,Lyell McEwin Hospital,LMH,2021-10,204
+hospital,Modbury Hospital,MPH,2021-10,139
+hospital,Noarlunga Hospital,NHS,2021-10,49
+hospital,The Queen Elizabeth Hospital,QEH,2021-10,345
+hospital,Women's and Children's Hospital,WCH,2021-10,24
+hospital,Flinders Medical Centre,FMC,2021-11,796
+hospital,Royal Adelaide Hospital,RAH,2021-11,618
+hospital,Lyell McEwin Hospital,LMH,2021-11,273
+hospital,Modbury Hospital,MPH,2021-11,184
+hospital,Noarlunga Hospital,NHS,2021-11,45
+hospital,The Queen Elizabeth Hospital,QEH,2021-11,182
+hospital,Women's and Children's Hospital,WCH,2021-11,38
+hospital,Flinders Medical Centre,FMC,2021-12,946
+hospital,Royal Adelaide Hospital,RAH,2021-12,532
+hospital,Lyell McEwin Hospital,LMH,2021-12,263
+hospital,Modbury Hospital,MPH,2021-12,130
+hospital,Noarlunga Hospital,NHS,2021-12,41
+hospital,The Queen Elizabeth Hospital,QEH,2021-12,166
+hospital,Women's and Children's Hospital,WCH,2021-12,32
+hospital,Flinders Medical Centre,FMC,2022-01,864
+hospital,Royal Adelaide Hospital,RAH,2022-01,409
+hospital,Lyell McEwin Hospital,LMH,2022-01,191
+hospital,Modbury Hospital,MPH,2022-01,138
+hospital,Noarlunga Hospital,NHS,2022-01,51
+hospital,The Queen Elizabeth Hospital,QEH,2022-01,203
+hospital,Women's and Children's Hospital,WCH,2022-01,34
+hospital,Flinders Medical Centre,FMC,2022-02,617
+hospital,Royal Adelaide Hospital,RAH,2022-02,438
+hospital,Lyell McEwin Hospital,LMH,2022-02,192
+hospital,Modbury Hospital,MPH,2022-02,84
+hospital,Noarlunga Hospital,NHS,2022-02,18
+hospital,The Queen Elizabeth Hospital,QEH,2022-02,143
+hospital,Women's and Children's Hospital,WCH,2022-02,29
+hospital,Flinders Medical Centre,FMC,2022-03,948
+hospital,Royal Adelaide Hospital,RAH,2022-03,1024
+hospital,Lyell McEwin Hospital,LMH,2022-03,288
+hospital,Modbury Hospital,MPH,2022-03,119
+hospital,Noarlunga Hospital,NHS,2022-03,37
+hospital,The Queen Elizabeth Hospital,QEH,2022-03,257
+hospital,Women's and Children's Hospital,WCH,2022-03,38
+hospital,Flinders Medical Centre,FMC,2022-04,1105
+hospital,Royal Adelaide Hospital,RAH,2022-04,786
+hospital,Lyell McEwin Hospital,LMH,2022-04,331
+hospital,Modbury Hospital,MPH,2022-04,129
+hospital,Noarlunga Hospital,NHS,2022-04,41
+hospital,The Queen Elizabeth Hospital,QEH,2022-04,217
+hospital,Women's and Children's Hospital,WCH,2022-04,28
+hospital,Flinders Medical Centre,FMC,2022-05,1411
+hospital,Royal Adelaide Hospital,RAH,2022-05,1047
+hospital,Lyell McEwin Hospital,LMH,2022-05,386
+hospital,Modbury Hospital,MPH,2022-05,150
+hospital,Noarlunga Hospital,NHS,2022-05,41
+hospital,The Queen Elizabeth Hospital,QEH,2022-05,354
+hospital,Women's and Children's Hospital,WCH,2022-05,32
+hospital,Flinders Medical Centre,FMC,2022-06,1314
+hospital,Royal Adelaide Hospital,RAH,2022-06,1307
+hospital,Lyell McEwin Hospital,LMH,2022-06,569
+hospital,Modbury Hospital,MPH,2022-06,180
+hospital,Noarlunga Hospital,NHS,2022-06,72
+hospital,The Queen Elizabeth Hospital,QEH,2022-06,379
+hospital,Women's and Children's Hospital,WCH,2022-06,31
+hospital,Flinders Medical Centre,FMC,2022-07,1202
+hospital,Royal Adelaide Hospital,RAH,2022-07,1093
+hospital,Lyell McEwin Hospital,LMH,2022-07,647
+hospital,Modbury Hospital,MPH,2022-07,194
+hospital,Noarlunga Hospital,NHS,2022-07,75
+hospital,The Queen Elizabeth Hospital,QEH,2022-07,412
+hospital,Women's and Children's Hospital,WCH,2022-07,24
+hospital,Flinders Medical Centre,FMC,2022-08,1176
+hospital,Royal Adelaide Hospital,RAH,2022-08,1093
+hospital,Lyell McEwin Hospital,LMH,2022-08,714
+hospital,Modbury Hospital,MPH,2022-08,248
+hospital,Noarlunga Hospital,NHS,2022-08,114
+hospital,The Queen Elizabeth Hospital,QEH,2022-08,384
+hospital,Women's and Children's Hospital,WCH,2022-08,32
+hospital,Flinders Medical Centre,FMC,2022-09,1036
+hospital,Royal Adelaide Hospital,RAH,2022-09,1058
+hospital,Lyell McEwin Hospital,LMH,2022-09,627
+hospital,Modbury Hospital,MPH,2022-09,272
+hospital,Noarlunga Hospital,NHS,2022-09,126
+hospital,The Queen Elizabeth Hospital,QEH,2022-09,415
+hospital,Women's and Children's Hospital,WCH,2022-09,33
+hospital,Flinders Medical Centre,FMC,2022-10,986
+hospital,Royal Adelaide Hospital,RAH,2022-10,1047
+hospital,Lyell McEwin Hospital,LMH,2022-10,621
+hospital,Modbury Hospital,MPH,2022-10,208
+hospital,Noarlunga Hospital,NHS,2022-10,89
+hospital,The Queen Elizabeth Hospital,QEH,2022-10,352
+hospital,Women's and Children's Hospital,WCH,2022-10,27
+hospital,Flinders Medical Centre,FMC,2022-11,1114
+hospital,Royal Adelaide Hospital,RAH,2022-11,1071
+hospital,Lyell McEwin Hospital,LMH,2022-11,665
+hospital,Modbury Hospital,MPH,2022-11,272
+hospital,Noarlunga Hospital,NHS,2022-11,114
+hospital,The Queen Elizabeth Hospital,QEH,2022-11,257
+hospital,Women's and Children's Hospital,WCH,2022-11,23
+hospital,Flinders Medical Centre,FMC,2022-12,1003
+hospital,Royal Adelaide Hospital,RAH,2022-12,1189
+hospital,Lyell McEwin Hospital,LMH,2022-12,653
+hospital,Modbury Hospital,MPH,2022-12,215
+hospital,Noarlunga Hospital,NHS,2022-12,94
+hospital,The Queen Elizabeth Hospital,QEH,2022-12,409
+hospital,Women's and Children's Hospital,WCH,2022-12,20
+hospital,Flinders Medical Centre,FMC,2023-01,930
+hospital,Royal Adelaide Hospital,RAH,2023-01,921
+hospital,Lyell McEwin Hospital,LMH,2023-01,546
+hospital,Modbury Hospital,MPH,2023-01,189
+hospital,Noarlunga Hospital,NHS,2023-01,70
+hospital,The Queen Elizabeth Hospital,QEH,2023-01,339
+hospital,Women's and Children's Hospital,WCH,2023-01,21
+hospital,Flinders Medical Centre,FMC,2023-02,784
+hospital,Royal Adelaide Hospital,RAH,2023-02,971
+hospital,Lyell McEwin Hospital,LMH,2023-02,514
+hospital,Modbury Hospital,MPH,2023-02,217
+hospital,Noarlunga Hospital,NHS,2023-02,55
+hospital,The Queen Elizabeth Hospital,QEH,2023-02,463
+hospital,Women's and Children's Hospital,WCH,2023-02,32
+hospital,Flinders Medical Centre,FMC,2023-03,1101
+hospital,Royal Adelaide Hospital,RAH,2023-03,1277
+hospital,Lyell McEwin Hospital,LMH,2023-03,651
+hospital,Modbury Hospital,MPH,2023-03,247
+hospital,Noarlunga Hospital,NHS,2023-03,82
+hospital,The Queen Elizabeth Hospital,QEH,2023-03,578
+hospital,Women's and Children's Hospital,WCH,2023-03,31
+hospital,Flinders Medical Centre,FMC,2023-04,782
+hospital,Royal Adelaide Hospital,RAH,2023-04,884
+hospital,Lyell McEwin Hospital,LMH,2023-04,517
+hospital,Modbury Hospital,MPH,2023-04,184
+hospital,Noarlunga Hospital,NHS,2023-04,55
+hospital,The Queen Elizabeth Hospital,QEH,2023-04,368
+hospital,Women's and Children's Hospital,WCH,2023-04,19
+hospital,Flinders Medical Centre,FMC,2023-05,879
+hospital,Royal Adelaide Hospital,RAH,2023-05,1090
+hospital,Lyell McEwin Hospital,LMH,2023-05,386
+hospital,Modbury Hospital,MPH,2023-05,123
+hospital,Noarlunga Hospital,NHS,2023-05,60
+hospital,The Queen Elizabeth Hospital,QEH,2023-05,411
+hospital,Women's and Children's Hospital,WCH,2023-05,24
+hospital,Flinders Medical Centre,FMC,2023-06,855
+hospital,Royal Adelaide Hospital,RAH,2023-06,1115
+hospital,Lyell McEwin Hospital,LMH,2023-06,406
+hospital,Modbury Hospital,MPH,2023-06,201
+hospital,Noarlunga Hospital,NHS,2023-06,82
+hospital,The Queen Elizabeth Hospital,QEH,2023-06,420
+hospital,Women's and Children's Hospital,WCH,2023-06,25
+hospital,Flinders Medical Centre,FMC,2023-07,999
+hospital,Royal Adelaide Hospital,RAH,2023-07,1031
+hospital,Lyell McEwin Hospital,LMH,2023-07,521
+hospital,Modbury Hospital,MPH,2023-07,195
+hospital,Noarlunga Hospital,NHS,2023-07,93
+hospital,The Queen Elizabeth Hospital,QEH,2023-07,486
+hospital,Women's and Children's Hospital,WCH,2023-07,29
+hospital,Flinders Medical Centre,FMC,2023-08,1001
+hospital,Royal Adelaide Hospital,RAH,2023-08,1202
+hospital,Lyell McEwin Hospital,LMH,2023-08,628
+hospital,Modbury Hospital,MPH,2023-08,214
+hospital,Noarlunga Hospital,NHS,2023-08,54
+hospital,The Queen Elizabeth Hospital,QEH,2023-08,597
+hospital,Women's and Children's Hospital,WCH,2023-08,26
+hospital,Flinders Medical Centre,FMC,2023-09,877
+hospital,Royal Adelaide Hospital,RAH,2023-09,982
+hospital,Lyell McEwin Hospital,LMH,2023-09,666
+hospital,Modbury Hospital,MPH,2023-09,218
+hospital,Noarlunga Hospital,NHS,2023-09,90
+hospital,The Queen Elizabeth Hospital,QEH,2023-09,438
+hospital,Women's and Children's Hospital,WCH,2023-09,20
+hospital,Flinders Medical Centre,FMC,2023-10,854
+hospital,Royal Adelaide Hospital,RAH,2023-10,840
+hospital,Lyell McEwin Hospital,LMH,2023-10,868
+hospital,Modbury Hospital,MPH,2023-10,220
+hospital,Noarlunga Hospital,NHS,2023-10,110
+hospital,The Queen Elizabeth Hospital,QEH,2023-10,409
+hospital,Women's and Children's Hospital,WCH,2023-10,20
+hospital,Flinders Medical Centre,FMC,2023-11,1121
+hospital,Royal Adelaide Hospital,RAH,2023-11,1333
+hospital,Lyell McEwin Hospital,LMH,2023-11,845
+hospital,Modbury Hospital,MPH,2023-11,270
+hospital,Noarlunga Hospital,NHS,2023-11,116
+hospital,The Queen Elizabeth Hospital,QEH,2023-11,570
+hospital,Women's and Children's Hospital,WCH,2023-11,29
+hospital,Flinders Medical Centre,FMC,2023-12,1030
+hospital,Royal Adelaide Hospital,RAH,2023-12,1092
+hospital,Lyell McEwin Hospital,LMH,2023-12,742
+hospital,Modbury Hospital,MPH,2023-12,196
+hospital,Noarlunga Hospital,NHS,2023-12,77
+hospital,The Queen Elizabeth Hospital,QEH,2023-12,438
+hospital,Women's and Children's Hospital,WCH,2023-12,20
+hospital,Flinders Medical Centre,FMC,2024-01,997
+hospital,Royal Adelaide Hospital,RAH,2024-01,1420
+hospital,Lyell McEwin Hospital,LMH,2024-01,721
+hospital,Modbury Hospital,MPH,2024-01,243
+hospital,Noarlunga Hospital,NHS,2024-01,69
+hospital,The Queen Elizabeth Hospital,QEH,2024-01,493
+hospital,Women's and Children's Hospital,WCH,2024-01,17
+hospital,Flinders Medical Centre,FMC,2024-02,1063
+hospital,Royal Adelaide Hospital,RAH,2024-02,1289
+hospital,Lyell McEwin Hospital,LMH,2024-02,544
+hospital,Modbury Hospital,MPH,2024-02,151
+hospital,Noarlunga Hospital,NHS,2024-02,99
+hospital,The Queen Elizabeth Hospital,QEH,2024-02,591
+hospital,Women's and Children's Hospital,WCH,2024-02,21
+hospital,Flinders Medical Centre,FMC,2024-03,1153
+hospital,Royal Adelaide Hospital,RAH,2024-03,1476
+hospital,Lyell McEwin Hospital,LMH,2024-03,479
+hospital,Modbury Hospital,MPH,2024-03,188
+hospital,Noarlunga Hospital,NHS,2024-03,103
+hospital,The Queen Elizabeth Hospital,QEH,2024-03,674
+hospital,Women's and Children's Hospital,WCH,2024-03,22
+hospital,Flinders Medical Centre,FMC,2024-04,968
+hospital,Royal Adelaide Hospital,RAH,2024-04,1315
+hospital,Lyell McEwin Hospital,LMH,2024-04,329
+hospital,Modbury Hospital,MPH,2024-04,180
+hospital,Noarlunga Hospital,NHS,2024-04,81
+hospital,The Queen Elizabeth Hospital,QEH,2024-04,561
+hospital,Women's and Children's Hospital,WCH,2024-04,15
+hospital,Flinders Medical Centre,FMC,2024-05,1376
+hospital,Royal Adelaide Hospital,RAH,2024-05,1680
+hospital,Lyell McEwin Hospital,LMH,2024-05,582
+hospital,Modbury Hospital,MPH,2024-05,271
+hospital,Noarlunga Hospital,NHS,2024-05,118
+hospital,The Queen Elizabeth Hospital,QEH,2024-05,722
+hospital,Women's and Children's Hospital,WCH,2024-05,23
+hospital,Flinders Medical Centre,FMC,2024-06,941
+hospital,Royal Adelaide Hospital,RAH,2024-06,1367
+hospital,Lyell McEwin Hospital,LMH,2024-06,563
+hospital,Modbury Hospital,MPH,2024-06,218
+hospital,Noarlunga Hospital,NHS,2024-06,90
+hospital,The Queen Elizabeth Hospital,QEH,2024-06,596
+hospital,Women's and Children's Hospital,WCH,2024-06,23
+hospital,Flinders Medical Centre,FMC,2024-07,1452
+hospital,Royal Adelaide Hospital,RAH,2024-07,1660
+hospital,Lyell McEwin Hospital,LMH,2024-07,847
+hospital,Modbury Hospital,MPH,2024-07,329
+hospital,Noarlunga Hospital,NHS,2024-07,159
+hospital,The Queen Elizabeth Hospital,QEH,2024-07,1061
+hospital,Women's and Children's Hospital,WCH,2024-07,32
+hospital,Flinders Medical Centre,FMC,2024-08,1268
+hospital,Royal Adelaide Hospital,RAH,2024-08,1633
+hospital,Lyell McEwin Hospital,LMH,2024-08,675
+hospital,Modbury Hospital,MPH,2024-08,357
+hospital,Noarlunga Hospital,NHS,2024-08,136
+hospital,The Queen Elizabeth Hospital,QEH,2024-08,1173
+hospital,Women's and Children's Hospital,WCH,2024-08,42
+hospital,Flinders Medical Centre,FMC,2024-09,829
+hospital,Royal Adelaide Hospital,RAH,2024-09,1018
+hospital,Lyell McEwin Hospital,LMH,2024-09,391
+hospital,Modbury Hospital,MPH,2024-09,179
+hospital,Noarlunga Hospital,NHS,2024-09,68
+hospital,The Queen Elizabeth Hospital,QEH,2024-09,597
+hospital,Women's and Children's Hospital,WCH,2024-09,25
+hospital,Flinders Medical Centre,FMC,2024-10,825
+hospital,Royal Adelaide Hospital,RAH,2024-10,1058
+hospital,Lyell McEwin Hospital,LMH,2024-10,318
+hospital,Modbury Hospital,MPH,2024-10,162
+hospital,Noarlunga Hospital,NHS,2024-10,82
+hospital,The Queen Elizabeth Hospital,QEH,2024-10,519
+hospital,Women's and Children's Hospital,WCH,2024-10,19
+hospital,Flinders Medical Centre,FMC,2024-11,808
+hospital,Royal Adelaide Hospital,RAH,2024-11,1208
+hospital,Lyell McEwin Hospital,LMH,2024-11,313
+hospital,Modbury Hospital,MPH,2024-11,165
+hospital,Noarlunga Hospital,NHS,2024-11,69
+hospital,The Queen Elizabeth Hospital,QEH,2024-11,633
+hospital,Women's and Children's Hospital,WCH,2024-11,28
+hospital,Flinders Medical Centre,FMC,2024-12,1035
+hospital,Royal Adelaide Hospital,RAH,2024-12,1071
+hospital,Lyell McEwin Hospital,LMH,2024-12,409
+hospital,Modbury Hospital,MPH,2024-12,165
+hospital,Noarlunga Hospital,NHS,2024-12,54
+hospital,The Queen Elizabeth Hospital,QEH,2024-12,662
+hospital,Women's and Children's Hospital,WCH,2024-12,16
+hospital,Flinders Medical Centre,FMC,2025-01,902
+hospital,Royal Adelaide Hospital,RAH,2025-01,1178
+hospital,Lyell McEwin Hospital,LMH,2025-01,472
+hospital,Modbury Hospital,MPH,2025-01,156
+hospital,Noarlunga Hospital,NHS,2025-01,78
+hospital,The Queen Elizabeth Hospital,QEH,2025-01,682
+hospital,Women's and Children's Hospital,WCH,2025-01,11
+hospital,Flinders Medical Centre,FMC,2025-02,876
+hospital,Royal Adelaide Hospital,RAH,2025-02,1489
+hospital,Lyell McEwin Hospital,LMH,2025-02,610
+hospital,Modbury Hospital,MPH,2025-02,235
+hospital,Noarlunga Hospital,NHS,2025-02,57
+hospital,The Queen Elizabeth Hospital,QEH,2025-02,699
+hospital,Women's and Children's Hospital,WCH,2025-02,15
+hospital,Flinders Medical Centre,FMC,2025-03,1121
+hospital,Royal Adelaide Hospital,RAH,2025-03,1465
+hospital,Lyell McEwin Hospital,LMH,2025-03,522
+hospital,Modbury Hospital,MPH,2025-03,161
+hospital,Noarlunga Hospital,NHS,2025-03,60
+hospital,The Queen Elizabeth Hospital,QEH,2025-03,779
+hospital,Women's and Children's Hospital,WCH,2025-03,26
+hospital,Flinders Medical Centre,FMC,2025-04,1021
+hospital,Royal Adelaide Hospital,RAH,2025-04,1194
+hospital,Lyell McEwin Hospital,LMH,2025-04,553
+hospital,Modbury Hospital,MPH,2025-04,166
+hospital,Noarlunga Hospital,NHS,2025-04,66
+hospital,The Queen Elizabeth Hospital,QEH,2025-04,675
+hospital,Women's and Children's Hospital,WCH,2025-04,24
+hospital,Flinders Medical Centre,FMC,2025-05,1317
+hospital,Royal Adelaide Hospital,RAH,2025-05,1698
+hospital,Lyell McEwin Hospital,LMH,2025-05,591
+hospital,Modbury Hospital,MPH,2025-05,228
+hospital,Noarlunga Hospital,NHS,2025-05,111
+hospital,The Queen Elizabeth Hospital,QEH,2025-05,820
+hospital,Women's and Children's Hospital,WCH,2025-05,24
+hospital,Flinders Medical Centre,FMC,2025-06,1422
+hospital,Royal Adelaide Hospital,RAH,2025-06,1603
+hospital,Lyell McEwin Hospital,LMH,2025-06,1012
+hospital,Modbury Hospital,MPH,2025-06,303
+hospital,Noarlunga Hospital,NHS,2025-06,101
+hospital,The Queen Elizabeth Hospital,QEH,2025-06,903
+hospital,Women's and Children's Hospital,WCH,2025-06,21
+hospital,Flinders Medical Centre,FMC,2025-07,1458
+hospital,Royal Adelaide Hospital,RAH,2025-07,1775
+hospital,Lyell McEwin Hospital,LMH,2025-07,959
+hospital,Modbury Hospital,MPH,2025-07,409
+hospital,Noarlunga Hospital,NHS,2025-07,226
+hospital,The Queen Elizabeth Hospital,QEH,2025-07,1008
+hospital,Women's and Children's Hospital,WCH,2025-07,31
+hospital,Flinders Medical Centre,FMC,2025-08,1167
+hospital,Royal Adelaide Hospital,RAH,2025-08,1595
+hospital,Lyell McEwin Hospital,LMH,2025-08,1175
+hospital,Modbury Hospital,MPH,2025-08,351
+hospital,Noarlunga Hospital,NHS,2025-08,124
+hospital,The Queen Elizabeth Hospital,QEH,2025-08,762
+hospital,Women's and Children's Hospital,WCH,2025-08,27
+hospital,Flinders Medical Centre,FMC,2025-09,1294
+hospital,Royal Adelaide Hospital,RAH,2025-09,1357
+hospital,Lyell McEwin Hospital,LMH,2025-09,755
+hospital,Modbury Hospital,MPH,2025-09,232
+hospital,Noarlunga Hospital,NHS,2025-09,166
+hospital,The Queen Elizabeth Hospital,QEH,2025-09,717
+hospital,Women's and Children's Hospital,WCH,2025-09,36
+hospital,Flinders Medical Centre,FMC,2025-10,1297
+hospital,Royal Adelaide Hospital,RAH,2025-10,1123
+hospital,Lyell McEwin Hospital,LMH,2025-10,544
+hospital,Modbury Hospital,MPH,2025-10,180
+hospital,Noarlunga Hospital,NHS,2025-10,194
+hospital,The Queen Elizabeth Hospital,QEH,2025-10,582
+hospital,Women's and Children's Hospital,WCH,2025-10,28
+hospital,Flinders Medical Centre,FMC,2025-11,937
+hospital,Royal Adelaide Hospital,RAH,2025-11,1055
+hospital,Lyell McEwin Hospital,LMH,2025-11,519
+hospital,Modbury Hospital,MPH,2025-11,164
+hospital,Noarlunga Hospital,NHS,2025-11,157
+hospital,The Queen Elizabeth Hospital,QEH,2025-11,572
+hospital,Women's and Children's Hospital,WCH,2025-11,19
+hospital,Flinders Medical Centre,FMC,2025-12,1111
+hospital,Royal Adelaide Hospital,RAH,2025-12,1214
+hospital,Lyell McEwin Hospital,LMH,2025-12,601
+hospital,Modbury Hospital,MPH,2025-12,212
+hospital,Noarlunga Hospital,NHS,2025-12,152
+hospital,The Queen Elizabeth Hospital,QEH,2025-12,671
+hospital,Women's and Children's Hospital,WCH,2025-12,23
+hospital,Flinders Medical Centre,FMC,2026-01,936
+hospital,Royal Adelaide Hospital,RAH,2026-01,1181
+hospital,Lyell McEwin Hospital,LMH,2026-01,579
+hospital,Modbury Hospital,MPH,2026-01,193
+hospital,Noarlunga Hospital,NHS,2026-01,184
+hospital,The Queen Elizabeth Hospital,QEH,2026-01,579
+hospital,Women's and Children's Hospital,WCH,2026-01,22
+hospital,Flinders Medical Centre,FMC,2026-02,1067
+hospital,Royal Adelaide Hospital,RAH,2026-02,1130
+hospital,Lyell McEwin Hospital,LMH,2026-02,548
+hospital,Modbury Hospital,MPH,2026-02,206
+hospital,Noarlunga Hospital,NHS,2026-02,170
+hospital,The Queen Elizabeth Hospital,QEH,2026-02,470
+hospital,Women's and Children's Hospital,WCH,2026-02,25
+hospital,Flinders Medical Centre,FMC,2026-03,1138
+hospital,Royal Adelaide Hospital,RAH,2026-03,919
+hospital,Lyell McEwin Hospital,LMH,2026-03,862
+hospital,Modbury Hospital,MPH,2026-03,260
+hospital,Noarlunga Hospital,NHS,2026-03,160
+hospital,The Queen Elizabeth Hospital,QEH,2026-03,388
+hospital,Women's and Children's Hospital,WCH,2026-03,23
+hospital,Flinders Medical Centre,FMC,2026-04,1231
+hospital,Royal Adelaide Hospital,RAH,2026-04,992
+hospital,Lyell McEwin Hospital,LMH,2026-04,830
+hospital,Modbury Hospital,MPH,2026-04,280
+hospital,Noarlunga Hospital,NHS,2026-04,172
+hospital,The Queen Elizabeth Hospital,QEH,2026-04,423
+hospital,Women's and Children's Hospital,WCH,2026-04,21
+hospital,Flinders Medical Centre,FMC,2026-05,1190
+hospital,Royal Adelaide Hospital,RAH,2026-05,971
+hospital,Lyell McEwin Hospital,LMH,2026-05,962
+hospital,Modbury Hospital,MPH,2026-05,278
+hospital,Noarlunga Hospital,NHS,2026-05,160
+hospital,The Queen Elizabeth Hospital,QEH,2026-05,368
+hospital,Women's and Children's Hospital,WCH,2026-05,28
+hospital,Flinders Medical Centre,FMC,2026-06,1486
+hospital,Royal Adelaide Hospital,RAH,2026-06,1225
+hospital,Lyell McEwin Hospital,LMH,2026-06,1172
+hospital,Modbury Hospital,MPH,2026-06,270
+hospital,Noarlunga Hospital,NHS,2026-06,168
+hospital,The Queen Elizabeth Hospital,QEH,2026-06,420
+hospital,Women's and Children's Hospital,WCH,2026-06,30
+hospital,Flinders Medical Centre,FMC,2026-07,1404
+hospital,Royal Adelaide Hospital,RAH,2026-07,1530
+hospital,Lyell McEwin Hospital,LMH,2026-07,1278
+hospital,Modbury Hospital,MPH,2026-07,282
+hospital,Noarlunga Hospital,NHS,2026-07,214
+hospital,The Queen Elizabeth Hospital,QEH,2026-07,703
+hospital,Women's and Children's Hospital,WCH,2026-07,23
+hospital,Flinders Medical Centre,FMC,2026-08,1387
+hospital,Royal Adelaide Hospital,RAH,2026-08,1478
+hospital,Lyell McEwin Hospital,LMH,2026-08,1613
+hospital,Modbury Hospital,MPH,2026-08,499
+hospital,Noarlunga Hospital,NHS,2026-08,234
+hospital,The Queen Elizabeth Hospital,QEH,2026-08,647
+hospital,Women's and Children's Hospital,WCH,2026-08,34
+hospital,Flinders Medical Centre,FMC,2026-09,1389
+hospital,Royal Adelaide Hospital,RAH,2026-09,1326
+hospital,Lyell McEwin Hospital,LMH,2026-09,1452
+hospital,Modbury Hospital,MPH,2026-09,519
+hospital,Noarlunga Hospital,NHS,2026-09,193
+hospital,The Queen Elizabeth Hospital,QEH,2026-09,593
+hospital,Women's and Children's Hospital,WCH,2026-09,36
+hospital,Flinders Medical Centre,FMC,2026-10,1255
+hospital,Royal Adelaide Hospital,RAH,2026-10,1218
+hospital,Lyell McEwin Hospital,LMH,2026-10,1215
+hospital,Modbury Hospital,MPH,2026-10,332
+hospital,Noarlunga Hospital,NHS,2026-10,172
+hospital,The Queen Elizabeth Hospital,QEH,2026-10,532
+hospital,Women's and Children's Hospital,WCH,2026-10,34
+lhn,Southern Adelaide LHN,SALHN,2017-07,153
+lhn,Central Adelaide LHN,CALHN,2017-07,130
+lhn,Northern Adelaide LHN,NALHN,2017-07,41
+lhn,Women's and Children's Health Network,WCHN,2017-07,4
+lhn,Southern Adelaide LHN,SALHN,2017-08,229
+lhn,Central Adelaide LHN,CALHN,2017-08,192
+lhn,Northern Adelaide LHN,NALHN,2017-08,59
+lhn,Women's and Children's Health Network,WCHN,2017-08,4
+lhn,Southern Adelaide LHN,SALHN,2017-09,278
+lhn,Central Adelaide LHN,CALHN,2017-09,490
+lhn,Northern Adelaide LHN,NALHN,2017-09,106
+lhn,Women's and Children's Health Network,WCHN,2017-09,5
+lhn,Southern Adelaide LHN,SALHN,2017-10,243
+lhn,Central Adelaide LHN,CALHN,2017-10,336
+lhn,Northern Adelaide LHN,NALHN,2017-10,76
+lhn,Women's and Children's Health Network,WCHN,2017-10,5
+lhn,Southern Adelaide LHN,SALHN,2017-11,225
+lhn,Central Adelaide LHN,CALHN,2017-11,271
+lhn,Northern Adelaide LHN,NALHN,2017-11,55
+lhn,Women's and Children's Health Network,WCHN,2017-11,3
+lhn,Southern Adelaide LHN,SALHN,2017-12,187
+lhn,Central Adelaide LHN,CALHN,2017-12,235
+lhn,Northern Adelaide LHN,NALHN,2017-12,56
+lhn,Women's and Children's Health Network,WCHN,2017-12,4
+lhn,Southern Adelaide LHN,SALHN,2018-01,162
+lhn,Central Adelaide LHN,CALHN,2018-01,301
+lhn,Northern Adelaide LHN,NALHN,2018-01,47
+lhn,Women's and Children's Health Network,WCHN,2018-01,6
+lhn,Southern Adelaide LHN,SALHN,2018-02,228
+lhn,Central Adelaide LHN,CALHN,2018-02,326
+lhn,Northern Adelaide LHN,NALHN,2018-02,95
+lhn,Women's and Children's Health Network,WCHN,2018-02,4
+lhn,Southern Adelaide LHN,SALHN,2018-03,258
+lhn,Central Adelaide LHN,CALHN,2018-03,398
+lhn,Northern Adelaide LHN,NALHN,2018-03,86
+lhn,Women's and Children's Health Network,WCHN,2018-03,7
+lhn,Southern Adelaide LHN,SALHN,2018-04,290
+lhn,Central Adelaide LHN,CALHN,2018-04,430
+lhn,Northern Adelaide LHN,NALHN,2018-04,105
+lhn,Women's and Children's Health Network,WCHN,2018-04,5
+lhn,Southern Adelaide LHN,SALHN,2018-05,299
+lhn,Central Adelaide LHN,CALHN,2018-05,546
+lhn,Northern Adelaide LHN,NALHN,2018-05,80
+lhn,Women's and Children's Health Network,WCHN,2018-05,8
+lhn,Southern Adelaide LHN,SALHN,2018-06,337
+lhn,Central Adelaide LHN,CALHN,2018-06,605
+lhn,Northern Adelaide LHN,NALHN,2018-06,81
+lhn,Women's and Children's Health Network,WCHN,2018-06,7
+lhn,Southern Adelaide LHN,SALHN,2018-07,295
+lhn,Central Adelaide LHN,CALHN,2018-07,676
+lhn,Northern Adelaide LHN,NALHN,2018-07,138
+lhn,Women's and Children's Health Network,WCHN,2018-07,6
+lhn,Southern Adelaide LHN,SALHN,2018-08,383
+lhn,Central Adelaide LHN,CALHN,2018-08,756
+lhn,Northern Adelaide LHN,NALHN,2018-08,138
+lhn,Women's and Children's Health Network,WCHN,2018-08,6
+lhn,Southern Adelaide LHN,SALHN,2018-09,470
+lhn,Central Adelaide LHN,CALHN,2018-09,708
+lhn,Northern Adelaide LHN,NALHN,2018-09,122
+lhn,Women's and Children's Health Network,WCHN,2018-09,5
+lhn,Southern Adelaide LHN,SALHN,2018-10,396
+lhn,Central Adelaide LHN,CALHN,2018-10,503
+lhn,Northern Adelaide LHN,NALHN,2018-10,129
+lhn,Women's and Children's Health Network,WCHN,2018-10,4
+lhn,Southern Adelaide LHN,SALHN,2018-11,343
+lhn,Central Adelaide LHN,CALHN,2018-11,850
+lhn,Northern Adelaide LHN,NALHN,2018-11,155
+lhn,Women's and Children's Health Network,WCHN,2018-11,4
+lhn,Southern Adelaide LHN,SALHN,2018-12,380
+lhn,Central Adelaide LHN,CALHN,2018-12,650
+lhn,Northern Adelaide LHN,NALHN,2018-12,121
+lhn,Women's and Children's Health Network,WCHN,2018-12,8
+lhn,Southern Adelaide LHN,SALHN,2019-01,409
+lhn,Central Adelaide LHN,CALHN,2019-01,774
+lhn,Northern Adelaide LHN,NALHN,2019-01,145
+lhn,Women's and Children's Health Network,WCHN,2019-01,5
+lhn,Southern Adelaide LHN,SALHN,2019-02,478
+lhn,Central Adelaide LHN,CALHN,2019-02,782
+lhn,Northern Adelaide LHN,NALHN,2019-02,128
+lhn,Women's and Children's Health Network,WCHN,2019-02,6
+lhn,Southern Adelaide LHN,SALHN,2019-03,423
+lhn,Central Adelaide LHN,CALHN,2019-03,561
+lhn,Northern Adelaide LHN,NALHN,2019-03,152
+lhn,Women's and Children's Health Network,WCHN,2019-03,12
+lhn,Southern Adelaide LHN,SALHN,2019-04,478
+lhn,Central Adelaide LHN,CALHN,2019-04,740
+lhn,Northern Adelaide LHN,NALHN,2019-04,202
+lhn,Women's and Children's Health Network,WCHN,2019-04,8
+lhn,Southern Adelaide LHN,SALHN,2019-05,527
+lhn,Central Adelaide LHN,CALHN,2019-05,842
+lhn,Northern Adelaide LHN,NALHN,2019-05,208
+lhn,Women's and Children's Health Network,WCHN,2019-05,11
+lhn,Southern Adelaide LHN,SALHN,2019-06,507
+lhn,Central Adelaide LHN,CALHN,2019-06,845
+lhn,Northern Adelaide LHN,NALHN,2019-06,192
+lhn,Women's and Children's Health Network,WCHN,2019-06,10
+lhn,Southern Adelaide LHN,SALHN,2019-07,500
+lhn,Central Adelaide LHN,CALHN,2019-07,769
+lhn,Northern Adelaide LHN,NALHN,2019-07,214
+lhn,Women's and Children's Health Network,WCHN,2019-07,6
+lhn,Southern Adelaide LHN,SALHN,2019-08,569
+lhn,Central Adelaide LHN,CALHN,2019-08,877
+lhn,Northern Adelaide LHN,NALHN,2019-08,194
+lhn,Women's and Children's Health Network,WCHN,2019-08,7
+lhn,Southern Adelaide LHN,SALHN,2019-09,667
+lhn,Central Adelaide LHN,CALHN,2019-09,927
+lhn,Northern Adelaide LHN,NALHN,2019-09,264
+lhn,Women's and Children's Health Network,WCHN,2019-09,9
+lhn,Southern Adelaide LHN,SALHN,2019-10,628
+lhn,Central Adelaide LHN,CALHN,2019-10,691
+lhn,Northern Adelaide LHN,NALHN,2019-10,213
+lhn,Women's and Children's Health Network,WCHN,2019-10,10
+lhn,Southern Adelaide LHN,SALHN,2019-11,561
+lhn,Central Adelaide LHN,CALHN,2019-11,788
+lhn,Northern Adelaide LHN,NALHN,2019-11,221
+lhn,Women's and Children's Health Network,WCHN,2019-11,7
+lhn,Southern Adelaide LHN,SALHN,2019-12,503
+lhn,Central Adelaide LHN,CALHN,2019-12,798
+lhn,Northern Adelaide LHN,NALHN,2019-12,202
+lhn,Women's and Children's Health Network,WCHN,2019-12,8
+lhn,Southern Adelaide LHN,SALHN,2020-01,462
+lhn,Central Adelaide LHN,CALHN,2020-01,532
+lhn,Northern Adelaide LHN,NALHN,2020-01,212
+lhn,Women's and Children's Health Network,WCHN,2020-01,7
+lhn,Southern Adelaide LHN,SALHN,2020-02,445
+lhn,Central Adelaide LHN,CALHN,2020-02,615
+lhn,Northern Adelaide LHN,NALHN,2020-02,197
+lhn,Women's and Children's Health Network,WCHN,2020-02,10
+lhn,Southern Adelaide LHN,SALHN,2020-03,295
+lhn,Central Adelaide LHN,CALHN,2020-03,527
+lhn,Northern Adelaide LHN,NALHN,2020-03,198
+lhn,Women's and Children's Health Network,WCHN,2020-03,10
+lhn,Southern Adelaide LHN,SALHN,2020-04,133
+lhn,Central Adelaide LHN,CALHN,2020-04,207
+lhn,Northern Adelaide LHN,NALHN,2020-04,144
+lhn,Women's and Children's Health Network,WCHN,2020-04,8
+lhn,Southern Adelaide LHN,SALHN,2020-05,321
+lhn,Central Adelaide LHN,CALHN,2020-05,248
+lhn,Northern Adelaide LHN,NALHN,2020-05,133
+lhn,Women's and Children's Health Network,WCHN,2020-05,6
+lhn,Southern Adelaide LHN,SALHN,2020-06,389
+lhn,Central Adelaide LHN,CALHN,2020-06,316
+lhn,Northern Adelaide LHN,NALHN,2020-06,180
+lhn,Women's and Children's Health Network,WCHN,2020-06,8
+lhn,Southern Adelaide LHN,SALHN,2020-07,441
+lhn,Central Adelaide LHN,CALHN,2020-07,559
+lhn,Northern Adelaide LHN,NALHN,2020-07,222
+lhn,Women's and Children's Health Network,WCHN,2020-07,10
+lhn,Southern Adelaide LHN,SALHN,2020-08,749
+lhn,Central Adelaide LHN,CALHN,2020-08,739
+lhn,Northern Adelaide LHN,NALHN,2020-08,249
+lhn,Women's and Children's Health Network,WCHN,2020-08,17
+lhn,Southern Adelaide LHN,SALHN,2020-09,528
+lhn,Central Adelaide LHN,CALHN,2020-09,558
+lhn,Northern Adelaide LHN,NALHN,2020-09,215
+lhn,Women's and Children's Health Network,WCHN,2020-09,19
+lhn,Southern Adelaide LHN,SALHN,2020-10,711
+lhn,Central Adelaide LHN,CALHN,2020-10,687
+lhn,Northern Adelaide LHN,NALHN,2020-10,263
+lhn,Women's and Children's Health Network,WCHN,2020-10,19
+lhn,Southern Adelaide LHN,SALHN,2020-11,540
+lhn,Central Adelaide LHN,CALHN,2020-11,737
+lhn,Northern Adelaide LHN,NALHN,2020-11,315
+lhn,Women's and Children's Health Network,WCHN,2020-11,15
+lhn,Southern Adelaide LHN,SALHN,2020-12,478
+lhn,Central Adelaide LHN,CALHN,2020-12,597
+lhn,Northern Adelaide LHN,NALHN,2020-12,271
+lhn,Women's and Children's Health Network,WCHN,2020-12,14
+lhn,Southern Adelaide LHN,SALHN,2021-01,709
+lhn,Central Adelaide LHN,CALHN,2021-01,725
+lhn,Northern Adelaide LHN,NALHN,2021-01,270
+lhn,Women's and Children's Health Network,WCHN,2021-01,13
+lhn,Southern Adelaide LHN,SALHN,2021-02,612
+lhn,Central Adelaide LHN,CALHN,2021-02,1054
+lhn,Northern Adelaide LHN,NALHN,2021-02,309
+lhn,Women's and Children's Health Network,WCHN,2021-02,17
+lhn,Southern Adelaide LHN,SALHN,2021-03,833
+lhn,Central Adelaide LHN,CALHN,2021-03,996
+lhn,Northern Adelaide LHN,NALHN,2021-03,246
+lhn,Women's and Children's Health Network,WCHN,2021-03,23
+lhn,Southern Adelaide LHN,SALHN,2021-04,918
+lhn,Central Adelaide LHN,CALHN,2021-04,1075
+lhn,Northern Adelaide LHN,NALHN,2021-04,274
+lhn,Women's and Children's Health Network,WCHN,2021-04,14
+lhn,Southern Adelaide LHN,SALHN,2021-05,1070
+lhn,Central Adelaide LHN,CALHN,2021-05,1351
+lhn,Northern Adelaide LHN,NALHN,2021-05,349
+lhn,Women's and Children's Health Network,WCHN,2021-05,29
+lhn,Southern Adelaide LHN,SALHN,2021-06,980
+lhn,Central Adelaide LHN,CALHN,2021-06,1004
+lhn,Northern Adelaide LHN,NALHN,2021-06,409
+lhn,Women's and Children's Health Network,WCHN,2021-06,24
+lhn,Southern Adelaide LHN,SALHN,2021-07,989
+lhn,Central Adelaide LHN,CALHN,2021-07,1142
+lhn,Northern Adelaide LHN,NALHN,2021-07,379
+lhn,Women's and Children's Health Network,WCHN,2021-07,28
+lhn,Southern Adelaide LHN,SALHN,2021-08,1032
+lhn,Central Adelaide LHN,CALHN,2021-08,1276
+lhn,Northern Adelaide LHN,NALHN,2021-08,396
+lhn,Women's and Children's Health Network,WCHN,2021-08,23
+lhn,Southern Adelaide LHN,SALHN,2021-09,899
+lhn,Central Adelaide LHN,CALHN,2021-09,1178
+lhn,Northern Adelaide LHN,NALHN,2021-09,369
+lhn,Women's and Children's Health Network,WCHN,2021-09,24
+lhn,Southern Adelaide LHN,SALHN,2021-10,1089
+lhn,Central Adelaide LHN,CALHN,2021-10,1412
+lhn,Northern Adelaide LHN,NALHN,2021-10,343
+lhn,Women's and Children's Health Network,WCHN,2021-10,24
+lhn,Southern Adelaide LHN,SALHN,2021-11,841
+lhn,Central Adelaide LHN,CALHN,2021-11,800
+lhn,Northern Adelaide LHN,NALHN,2021-11,457
+lhn,Women's and Children's Health Network,WCHN,2021-11,38
+lhn,Southern Adelaide LHN,SALHN,2021-12,987
+lhn,Central Adelaide LHN,CALHN,2021-12,698
+lhn,Northern Adelaide LHN,NALHN,2021-12,393
+lhn,Women's and Children's Health Network,WCHN,2021-12,32
+lhn,Southern Adelaide LHN,SALHN,2022-01,915
+lhn,Central Adelaide LHN,CALHN,2022-01,613
+lhn,Northern Adelaide LHN,NALHN,2022-01,329
+lhn,Women's and Children's Health Network,WCHN,2022-01,34
+lhn,Southern Adelaide LHN,SALHN,2022-02,635
+lhn,Central Adelaide LHN,CALHN,2022-02,581
+lhn,Northern Adelaide LHN,NALHN,2022-02,277
+lhn,Women's and Children's Health Network,WCHN,2022-02,29
+lhn,Southern Adelaide LHN,SALHN,2022-03,985
+lhn,Central Adelaide LHN,CALHN,2022-03,1281
+lhn,Northern Adelaide LHN,NALHN,2022-03,407
+lhn,Women's and Children's Health Network,WCHN,2022-03,38
+lhn,Southern Adelaide LHN,SALHN,2022-04,1146
+lhn,Central Adelaide LHN,CALHN,2022-04,1003
+lhn,Northern Adelaide LHN,NALHN,2022-04,460
+lhn,Women's and Children's Health Network,WCHN,2022-04,28
+lhn,Southern Adelaide LHN,SALHN,2022-05,1452
+lhn,Central Adelaide LHN,CALHN,2022-05,1402
+lhn,Northern Adelaide LHN,NALHN,2022-05,536
+lhn,Women's and Children's Health Network,WCHN,2022-05,32
+lhn,Southern Adelaide LHN,SALHN,2022-06,1387
+lhn,Central Adelaide LHN,CALHN,2022-06,1686
+lhn,Northern Adelaide LHN,NALHN,2022-06,750
+lhn,Women's and Children's Health Network,WCHN,2022-06,31
+lhn,Southern Adelaide LHN,SALHN,2022-07,1277
+lhn,Central Adelaide LHN,CALHN,2022-07,1505
+lhn,Northern Adelaide LHN,NALHN,2022-07,842
+lhn,Women's and Children's Health Network,WCHN,2022-07,24
+lhn,Southern Adelaide LHN,SALHN,2022-08,1291
+lhn,Central Adelaide LHN,CALHN,2022-08,1478
+lhn,Northern Adelaide LHN,NALHN,2022-08,962
+lhn,Women's and Children's Health Network,WCHN,2022-08,32
+lhn,Southern Adelaide LHN,SALHN,2022-09,1162
+lhn,Central Adelaide LHN,CALHN,2022-09,1473
+lhn,Northern Adelaide LHN,NALHN,2022-09,899
+lhn,Women's and Children's Health Network,WCHN,2022-09,33
+lhn,Southern Adelaide LHN,SALHN,2022-10,1075
+lhn,Central Adelaide LHN,CALHN,2022-10,1399
+lhn,Northern Adelaide LHN,NALHN,2022-10,829
+lhn,Women's and Children's Health Network,WCHN,2022-10,27
+lhn,Southern Adelaide LHN,SALHN,2022-11,1228
+lhn,Central Adelaide LHN,CALHN,2022-11,1328
+lhn,Northern Adelaide LHN,NALHN,2022-11,937
+lhn,Women's and Children's Health Network,WCHN,2022-11,23
+lhn,Southern Adelaide LHN,SALHN,2022-12,1096
+lhn,Central Adelaide LHN,CALHN,2022-12,1598
+lhn,Northern Adelaide LHN,NALHN,2022-12,868
+lhn,Women's and Children's Health Network,WCHN,2022-12,20
+lhn,Southern Adelaide LHN,SALHN,2023-01,1000
+lhn,Central Adelaide LHN,CALHN,2023-01,1260
+lhn,Northern Adelaide LHN,NALHN,2023-01,735
+lhn,Women's and Children's Health Network,WCHN,2023-01,21
+lhn,Southern Adelaide LHN,SALHN,2023-02,839
+lhn,Central Adelaide LHN,CALHN,2023-02,1434
+lhn,Northern Adelaide LHN,NALHN,2023-02,731
+lhn,Women's and Children's Health Network,WCHN,2023-02,32
+lhn,Southern Adelaide LHN,SALHN,2023-03,1183
+lhn,Central Adelaide LHN,CALHN,2023-03,1855
+lhn,Northern Adelaide LHN,NALHN,2023-03,898
+lhn,Women's and Children's Health Network,WCHN,2023-03,31
+lhn,Southern Adelaide LHN,SALHN,2023-04,837
+lhn,Central Adelaide LHN,CALHN,2023-04,1253
+lhn,Northern Adelaide LHN,NALHN,2023-04,701
+lhn,Women's and Children's Health Network,WCHN,2023-04,19
+lhn,Southern Adelaide LHN,SALHN,2023-05,938
+lhn,Central Adelaide LHN,CALHN,2023-05,1501
+lhn,Northern Adelaide LHN,NALHN,2023-05,509
+lhn,Women's and Children's Health Network,WCHN,2023-05,24
+lhn,Southern Adelaide LHN,SALHN,2023-06,937
+lhn,Central Adelaide LHN,CALHN,2023-06,1536
+lhn,Northern Adelaide LHN,NALHN,2023-06,607
+lhn,Women's and Children's Health Network,WCHN,2023-06,25
+lhn,Southern Adelaide LHN,SALHN,2023-07,1092
+lhn,Central Adelaide LHN,CALHN,2023-07,1517
+lhn,Northern Adelaide LHN,NALHN,2023-07,716
+lhn,Women's and Children's Health Network,WCHN,2023-07,29
+lhn,Southern Adelaide LHN,SALHN,2023-08,1055
+lhn,Central Adelaide LHN,CALHN,2023-08,1799
+lhn,Northern Adelaide LHN,NALHN,2023-08,842
+lhn,Women's and Children's Health Network,WCHN,2023-08,26
+lhn,Southern Adelaide LHN,SALHN,2023-09,966
+lhn,Central Adelaide LHN,CALHN,2023-09,1420
+lhn,Northern Adelaide LHN,NALHN,2023-09,884
+lhn,Women's and Children's Health Network,WCHN,2023-09,20
+lhn,Southern Adelaide LHN,SALHN,2023-10,965
+lhn,Central Adelaide LHN,CALHN,2023-10,1249
+lhn,Northern Adelaide LHN,NALHN,2023-10,1089
+lhn,Women's and Children's Health Network,WCHN,2023-10,20
+lhn,Southern Adelaide LHN,SALHN,2023-11,1238
+lhn,Central Adelaide LHN,CALHN,2023-11,1903
+lhn,Northern Adelaide LHN,NALHN,2023-11,1116
+lhn,Women's and Children's Health Network,WCHN,2023-11,29
+lhn,Southern Adelaide LHN,SALHN,2023-12,1107
+lhn,Central Adelaide LHN,CALHN,2023-12,1530
+lhn,Northern Adelaide LHN,NALHN,2023-12,938
+lhn,Women's and Children's Health Network,WCHN,2023-12,20
+lhn,Southern Adelaide LHN,SALHN,2024-01,1066
+lhn,Central Adelaide LHN,CALHN,2024-01,1913
+lhn,Northern Adelaide LHN,NALHN,2024-01,964
+lhn,Women's and Children's Health Network,WCHN,2024-01,17
+lhn,Southern Adelaide LHN,SALHN,2024-02,1162
+lhn,Central Adelaide LHN,CALHN,2024-02,1880
+lhn,Northern Adelaide LHN,NALHN,2024-02,694
+lhn,Women's and Children's Health Network,WCHN,2024-02,21
+lhn,Southern Adelaide LHN,SALHN,2024-03,1255
+lhn,Central Adelaide LHN,CALHN,2024-03,2150
+lhn,Northern Adelaide LHN,NALHN,2024-03,667
+lhn,Women's and Children's Health Network,WCHN,2024-03,22
+lhn,Southern Adelaide LHN,SALHN,2024-04,1050
+lhn,Central Adelaide LHN,CALHN,2024-04,1876
+lhn,Northern Adelaide LHN,NALHN,2024-04,509
+lhn,Women's and Children's Health Network,WCHN,2024-04,15
+lhn,Southern Adelaide LHN,SALHN,2024-05,1494
+lhn,Central Adelaide LHN,CALHN,2024-05,2402
+lhn,Northern Adelaide LHN,NALHN,2024-05,854
+lhn,Women's and Children's Health Network,WCHN,2024-05,23
+lhn,Southern Adelaide LHN,SALHN,2024-06,1031
+lhn,Central Adelaide LHN,CALHN,2024-06,1963
+lhn,Northern Adelaide LHN,NALHN,2024-06,781
+lhn,Women's and Children's Health Network,WCHN,2024-06,23
+lhn,Southern Adelaide LHN,SALHN,2024-07,1611
+lhn,Central Adelaide LHN,CALHN,2024-07,2721
+lhn,Northern Adelaide LHN,NALHN,2024-07,1176
+lhn,Women's and Children's Health Network,WCHN,2024-07,32
+lhn,Southern Adelaide LHN,SALHN,2024-08,1403
+lhn,Central Adelaide LHN,CALHN,2024-08,2806
+lhn,Northern Adelaide LHN,NALHN,2024-08,1032
+lhn,Women's and Children's Health Network,WCHN,2024-08,42
+lhn,Southern Adelaide LHN,SALHN,2024-09,897
+lhn,Central Adelaide LHN,CALHN,2024-09,1615
+lhn,Northern Adelaide LHN,NALHN,2024-09,570
+lhn,Women's and Children's Health Network,WCHN,2024-09,25
+lhn,Southern Adelaide LHN,SALHN,2024-10,907
+lhn,Central Adelaide LHN,CALHN,2024-10,1578
+lhn,Northern Adelaide LHN,NALHN,2024-10,480
+lhn,Women's and Children's Health Network,WCHN,2024-10,19
+lhn,Southern Adelaide LHN,SALHN,2024-11,877
+lhn,Central Adelaide LHN,CALHN,2024-11,1841
+lhn,Northern Adelaide LHN,NALHN,2024-11,478
+lhn,Women's and Children's Health Network,WCHN,2024-11,28
+lhn,Southern Adelaide LHN,SALHN,2024-12,1089
+lhn,Central Adelaide LHN,CALHN,2024-12,1732
+lhn,Northern Adelaide LHN,NALHN,2024-12,574
+lhn,Women's and Children's Health Network,WCHN,2024-12,16
+lhn,Southern Adelaide LHN,SALHN,2025-01,980
+lhn,Central Adelaide LHN,CALHN,2025-01,1861
+lhn,Northern Adelaide LHN,NALHN,2025-01,628
+lhn,Women's and Children's Health Network,WCHN,2025-01,11
+lhn,Southern Adelaide LHN,SALHN,2025-02,933
+lhn,Central Adelaide LHN,CALHN,2025-02,2188
+lhn,Northern Adelaide LHN,NALHN,2025-02,845
+lhn,Women's and Children's Health Network,WCHN,2025-02,15
+lhn,Southern Adelaide LHN,SALHN,2025-03,1181
+lhn,Central Adelaide LHN,CALHN,2025-03,2244
+lhn,Northern Adelaide LHN,NALHN,2025-03,683
+lhn,Women's and Children's Health Network,WCHN,2025-03,26
+lhn,Southern Adelaide LHN,SALHN,2025-04,1088
+lhn,Central Adelaide LHN,CALHN,2025-04,1869
+lhn,Northern Adelaide LHN,NALHN,2025-04,720
+lhn,Women's and Children's Health Network,WCHN,2025-04,24
+lhn,Southern Adelaide LHN,SALHN,2025-05,1428
+lhn,Central Adelaide LHN,CALHN,2025-05,2517
+lhn,Northern Adelaide LHN,NALHN,2025-05,819
+lhn,Women's and Children's Health Network,WCHN,2025-05,24
+lhn,Southern Adelaide LHN,SALHN,2025-06,1522
+lhn,Central Adelaide LHN,CALHN,2025-06,2505
+lhn,Northern Adelaide LHN,NALHN,2025-06,1316
+lhn,Women's and Children's Health Network,WCHN,2025-06,21
+lhn,Southern Adelaide LHN,SALHN,2025-07,1684
+lhn,Central Adelaide LHN,CALHN,2025-07,2783
+lhn,Northern Adelaide LHN,NALHN,2025-07,1368
+lhn,Women's and Children's Health Network,WCHN,2025-07,31
+lhn,Southern Adelaide LHN,SALHN,2025-08,1291
+lhn,Central Adelaide LHN,CALHN,2025-08,2357
+lhn,Northern Adelaide LHN,NALHN,2025-08,1526
+lhn,Women's and Children's Health Network,WCHN,2025-08,27
+lhn,Southern Adelaide LHN,SALHN,2025-09,1461
+lhn,Central Adelaide LHN,CALHN,2025-09,2074
+lhn,Northern Adelaide LHN,NALHN,2025-09,987
+lhn,Women's and Children's Health Network,WCHN,2025-09,36
+lhn,Southern Adelaide LHN,SALHN,2025-10,1491
+lhn,Central Adelaide LHN,CALHN,2025-10,1705
+lhn,Northern Adelaide LHN,NALHN,2025-10,724
+lhn,Women's and Children's Health Network,WCHN,2025-10,28
+lhn,Southern Adelaide LHN,SALHN,2025-11,1094
+lhn,Central Adelaide LHN,CALHN,2025-11,1627
+lhn,Northern Adelaide LHN,NALHN,2025-11,683
+lhn,Women's and Children's Health Network,WCHN,2025-11,19
+lhn,Southern Adelaide LHN,SALHN,2025-12,1262
+lhn,Central Adelaide LHN,CALHN,2025-12,1884
+lhn,Northern Adelaide LHN,NALHN,2025-12,813
+lhn,Women's and Children's Health Network,WCHN,2025-12,23
+lhn,Southern Adelaide LHN,SALHN,2026-01,1120
+lhn,Central Adelaide LHN,CALHN,2026-01,1760
+lhn,Northern Adelaide LHN,NALHN,2026-01,772
+lhn,Women's and Children's Health Network,WCHN,2026-01,22
+lhn,Southern Adelaide LHN,SALHN,2026-02,1237
+lhn,Central Adelaide LHN,CALHN,2026-02,1600
+lhn,Northern Adelaide LHN,NALHN,2026-02,754
+lhn,Women's and Children's Health Network,WCHN,2026-02,25
+lhn,Southern Adelaide LHN,SALHN,2026-03,1298
+lhn,Central Adelaide LHN,CALHN,2026-03,1308
+lhn,Northern Adelaide LHN,NALHN,2026-03,1122
+lhn,Women's and Children's Health Network,WCHN,2026-03,23
+lhn,Southern Adelaide LHN,SALHN,2026-04,1403
+lhn,Central Adelaide LHN,CALHN,2026-04,1415
+lhn,Northern Adelaide LHN,NALHN,2026-04,1110
+lhn,Women's and Children's Health Network,WCHN,2026-04,21
+lhn,Southern Adelaide LHN,SALHN,2026-05,1350
+lhn,Central Adelaide LHN,CALHN,2026-05,1339
+lhn,Northern Adelaide LHN,NALHN,2026-05,1240
+lhn,Women's and Children's Health Network,WCHN,2026-05,28
+lhn,Southern Adelaide LHN,SALHN,2026-06,1653
+lhn,Central Adelaide LHN,CALHN,2026-06,1645
+lhn,Northern Adelaide LHN,NALHN,2026-06,1442
+lhn,Women's and Children's Health Network,WCHN,2026-06,30
+lhn,Southern Adelaide LHN,SALHN,2026-07,1619
+lhn,Central Adelaide LHN,CALHN,2026-07,2232
+lhn,Northern Adelaide LHN,NALHN,2026-07,1560
+lhn,Women's and Children's Health Network,WCHN,2026-07,23
+lhn,Southern Adelaide LHN,SALHN,2026-08,1621
+lhn,Central Adelaide LHN,CALHN,2026-08,2125
+lhn,Northern Adelaide LHN,NALHN,2026-08,2111
+lhn,Women's and Children's Health Network,WCHN,2026-08,34
+lhn,Southern Adelaide LHN,SALHN,2026-09,1581
+lhn,Central Adelaide LHN,CALHN,2026-09,1919
+lhn,Northern Adelaide LHN,NALHN,2026-09,1970
+lhn,Women's and Children's Health Network,WCHN,2026-09,36
+lhn,Southern Adelaide LHN,SALHN,2026-10,1427
+lhn,Central Adelaide LHN,CALHN,2026-10,1751
+lhn,Northern Adelaide LHN,NALHN,2026-10,1546
+lhn,Women's and Children's Health Network,WCHN,2026-10,34
+all_sites,All metropolitan sites,TOTAL,2017-07,328
+all_sites,All metropolitan sites,TOTAL,2017-08,484
+all_sites,All metropolitan sites,TOTAL,2017-09,878
+all_sites,All metropolitan sites,TOTAL,2017-10,660
+all_sites,All metropolitan sites,TOTAL,2017-11,555
+all_sites,All metropolitan sites,TOTAL,2017-12,482
+all_sites,All metropolitan sites,TOTAL,2018-01,516
+all_sites,All metropolitan sites,TOTAL,2018-02,652
+all_sites,All metropolitan sites,TOTAL,2018-03,749
+all_sites,All metropolitan sites,TOTAL,2018-04,830
+all_sites,All metropolitan sites,TOTAL,2018-05,933
+all_sites,All metropolitan sites,TOTAL,2018-06,1030
+all_sites,All metropolitan sites,TOTAL,2018-07,1116
+all_sites,All metropolitan sites,TOTAL,2018-08,1282
+all_sites,All metropolitan sites,TOTAL,2018-09,1306
+all_sites,All metropolitan sites,TOTAL,2018-10,1032
+all_sites,All metropolitan sites,TOTAL,2018-11,1353
+all_sites,All metropolitan sites,TOTAL,2018-12,1159
+all_sites,All metropolitan sites,TOTAL,2019-01,1333
+all_sites,All metropolitan sites,TOTAL,2019-02,1394
+all_sites,All metropolitan sites,TOTAL,2019-03,1149
+all_sites,All metropolitan sites,TOTAL,2019-04,1427
+all_sites,All metropolitan sites,TOTAL,2019-05,1587
+all_sites,All metropolitan sites,TOTAL,2019-06,1554
+all_sites,All metropolitan sites,TOTAL,2019-07,1490
+all_sites,All metropolitan sites,TOTAL,2019-08,1647
+all_sites,All metropolitan sites,TOTAL,2019-09,1867
+all_sites,All metropolitan sites,TOTAL,2019-10,1542
+all_sites,All metropolitan sites,TOTAL,2019-11,1578
+all_sites,All metropolitan sites,TOTAL,2019-12,1511
+all_sites,All metropolitan sites,TOTAL,2020-01,1212
+all_sites,All metropolitan sites,TOTAL,2020-02,1267
+all_sites,All metropolitan sites,TOTAL,2020-03,1030
+all_sites,All metropolitan sites,TOTAL,2020-04,492
+all_sites,All metropolitan sites,TOTAL,2020-05,709
+all_sites,All metropolitan sites,TOTAL,2020-06,894
+all_sites,All metropolitan sites,TOTAL,2020-07,1232
+all_sites,All metropolitan sites,TOTAL,2020-08,1754
+all_sites,All metropolitan sites,TOTAL,2020-09,1320
+all_sites,All metropolitan sites,TOTAL,2020-10,1680
+all_sites,All metropolitan sites,TOTAL,2020-11,1607
+all_sites,All metropolitan sites,TOTAL,2020-12,1360
+all_sites,All metropolitan sites,TOTAL,2021-01,1718
+all_sites,All metropolitan sites,TOTAL,2021-02,1992
+all_sites,All metropolitan sites,TOTAL,2021-03,2098
+all_sites,All metropolitan sites,TOTAL,2021-04,2280
+all_sites,All metropolitan sites,TOTAL,2021-05,2800
+all_sites,All metropolitan sites,TOTAL,2021-06,2416
+all_sites,All metropolitan sites,TOTAL,2021-07,2537
+all_sites,All metropolitan sites,TOTAL,2021-08,2727
+all_sites,All metropolitan sites,TOTAL,2021-09,2470
+all_sites,All metropolitan sites,TOTAL,2021-10,2867
+all_sites,All metropolitan sites,TOTAL,2021-11,2137
+all_sites,All metropolitan sites,TOTAL,2021-12,2110
+all_sites,All metropolitan sites,TOTAL,2022-01,1890
+all_sites,All metropolitan sites,TOTAL,2022-02,1522
+all_sites,All metropolitan sites,TOTAL,2022-03,2711
+all_sites,All metropolitan sites,TOTAL,2022-04,2637
+all_sites,All metropolitan sites,TOTAL,2022-05,3422
+all_sites,All metropolitan sites,TOTAL,2022-06,3854
+all_sites,All metropolitan sites,TOTAL,2022-07,3647
+all_sites,All metropolitan sites,TOTAL,2022-08,3763
+all_sites,All metropolitan sites,TOTAL,2022-09,3567
+all_sites,All metropolitan sites,TOTAL,2022-10,3330
+all_sites,All metropolitan sites,TOTAL,2022-11,3516
+all_sites,All metropolitan sites,TOTAL,2022-12,3583
+all_sites,All metropolitan sites,TOTAL,2023-01,3017
+all_sites,All metropolitan sites,TOTAL,2023-02,3036
+all_sites,All metropolitan sites,TOTAL,2023-03,3968
+all_sites,All metropolitan sites,TOTAL,2023-04,2810
+all_sites,All metropolitan sites,TOTAL,2023-05,2972
+all_sites,All metropolitan sites,TOTAL,2023-06,3105
+all_sites,All metropolitan sites,TOTAL,2023-07,3354
+all_sites,All metropolitan sites,TOTAL,2023-08,3721
+all_sites,All metropolitan sites,TOTAL,2023-09,3290
+all_sites,All metropolitan sites,TOTAL,2023-10,3322
+all_sites,All metropolitan sites,TOTAL,2023-11,4285
+all_sites,All metropolitan sites,TOTAL,2023-12,3594
+all_sites,All metropolitan sites,TOTAL,2024-01,3960
+all_sites,All metropolitan sites,TOTAL,2024-02,3757
+all_sites,All metropolitan sites,TOTAL,2024-03,4095
+all_sites,All metropolitan sites,TOTAL,2024-04,3450
+all_sites,All metropolitan sites,TOTAL,2024-05,4773
+all_sites,All metropolitan sites,TOTAL,2024-06,3798
+all_sites,All metropolitan sites,TOTAL,2024-07,5539
+all_sites,All metropolitan sites,TOTAL,2024-08,5284
+all_sites,All metropolitan sites,TOTAL,2024-09,3107
+all_sites,All metropolitan sites,TOTAL,2024-10,2983
+all_sites,All metropolitan sites,TOTAL,2024-11,3224
+all_sites,All metropolitan sites,TOTAL,2024-12,3411
+all_sites,All metropolitan sites,TOTAL,2025-01,3480
+all_sites,All metropolitan sites,TOTAL,2025-02,3981
+all_sites,All metropolitan sites,TOTAL,2025-03,4134
+all_sites,All metropolitan sites,TOTAL,2025-04,3700
+all_sites,All metropolitan sites,TOTAL,2025-05,4789
+all_sites,All metropolitan sites,TOTAL,2025-06,5364
+all_sites,All metropolitan sites,TOTAL,2025-07,5866
+all_sites,All metropolitan sites,TOTAL,2025-08,5201
+all_sites,All metropolitan sites,TOTAL,2025-09,4557
+all_sites,All metropolitan sites,TOTAL,2025-10,3948
+all_sites,All metropolitan sites,TOTAL,2025-11,3422
+all_sites,All metropolitan sites,TOTAL,2025-12,3983
+all_sites,All metropolitan sites,TOTAL,2026-01,3673
+all_sites,All metropolitan sites,TOTAL,2026-02,3616
+all_sites,All metropolitan sites,TOTAL,2026-03,3750
+all_sites,All metropolitan sites,TOTAL,2026-04,3949
+all_sites,All metropolitan sites,TOTAL,2026-05,3958
+all_sites,All metropolitan sites,TOTAL,2026-06,4770
+all_sites,All metropolitan sites,TOTAL,2026-07,5434
+all_sites,All metropolitan sites,TOTAL,2026-08,5891
+all_sites,All metropolitan sites,TOTAL,2026-09,5507
+all_sites,All metropolitan sites,TOTAL,2026-10,4759
