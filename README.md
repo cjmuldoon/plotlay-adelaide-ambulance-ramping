@@ -9,9 +9,9 @@ most in any month since the series began in July 2017.
 
 Made in [Plotlay](https://www.getplotlay.com)'s Analysis as a funnel chart: a bar for each month from January 2019 to
 October 2026, as tall as its hours ramped, its line running into one rope along the last kilometre of road to the
-hospital's ambulance bay, as wide as the month's hours and coloured by them. In the rope the 94 months run as 9
-separate strands, about 10 months to a strand. Before the bay the rope opens into a band where each month has its
-own line: the quiet months through the middle, the busiest out to the edges. The band runs straight across the bends
+hospital's ambulance bay, each a thin thread coloured by the month's hours and a little wider for a busier month.
+In the rope the 94 threads run tightly together. Before the bay the rope opens into a band where the threads come
+loose: the quiet months straight through the middle, the busiest wandering and looping out to the edges. The band runs straight across the bends
 of the road, then closes into the bay. The roads are to scale; the band is schematic.
 
 **Each line is a month of published hours, not an ambulance.** No individual ambulance records are used or implied.
