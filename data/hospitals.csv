@@ -1,8 +1,8 @@
-Hospital,Code,Hours ramped 2019,Hours ramped 2025,Times 2019,Lat,Lng
-Royal Adelaide Hospital,RAH,7574,16746,2.2,-34.9206,138.58661
-Flinders Medical Centre,FMC,5955,13923,2.3,-35.02139,138.56884
-The Queen Elizabeth Hospital,QEH,1818,8870,4.9,-34.88365,138.53412
-Lyell McEwin Hospital,LMH,1440,8313,5.8,-34.74762,138.66429
-Modbury Hospital,MPH,896,2797,3.1,-34.8342,138.69056
-Noarlunga Hospital,NHS,290,1492,5.1,-35.13981,138.50069
-Women's and Children's Hospital,WCH,99,285,2.9,-34.9115,138.60001
+Hospital,Code,Hours ramped 2019,Hours ramped 2025,Times 2019,Hours ramped Jan to Oct 2026,Busiest month,Hours in busiest month,Hours in the 94 months drawn,Lat,Lng
+Lyell McEwin Hospital,LMH,1440,8313,5.8,10511,2026-08,1613,44045,-34.74762,138.66429
+Royal Adelaide Hospital,RAH,7574,16746,2.2,11970,2025-07,1775,91848,-34.9206,138.58661
+Flinders Medical Centre,FMC,5955,13923,2.3,12483,2026-06,1486,84856,-35.02139,138.56884
+The Queen Elizabeth Hospital,QEH,1818,8870,4.9,5123,2024-08,1173,37360,-34.88365,138.53412
+Modbury Hospital,MPH,896,2797,3.1,3119,2026-09,519,16461,-34.8342,138.69056
+Noarlunga Hospital,NHS,290,1492,5.1,1827,2026-08,234,7214,-35.13981,138.50069
+Women's and Children's Hospital,WCH,99,285,2.9,276,2024-08,42,2022,-34.9115,138.60001
